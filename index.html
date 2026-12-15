@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreeDeal · 生活羊毛雷达</title>
+  <meta name="description" content="FreeDeal 生活羊毛雷达：定时汇总免登录的公开线报源，按银行支付、话费流量、外卖出行、会员影音、免费实物、AI 免费额度、云 / VPS 分类，每条附原文链接、来源和核对时间。">
+  <link rel="canonical" href="https://aipmandy.github.io/FreeDeal/">
+  <link rel="alternate" type="application/rss+xml" href="./feed.xml" title="FreeDeal RSS">
+  <link rel="alternate" type="text/plain" href="./llms.txt" title="llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FreeDeal">
+  <meta property="og:title" content="FreeDeal · 生活羊毛雷达">
+  <meta property="og:description" content="定时汇总免登录的公开线报源，每条附原文链接、来源和核对时间。">
+  <meta property="og:url" content="https://aipmandy.github.io/FreeDeal/">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="theme-color" content="#f6f7f5">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "FreeDeal",
+    "url": "https://aipmandy.github.io/FreeDeal/",
+    "description": "FreeDeal 生活羊毛雷达：定时汇总免登录的公开线报源。",
+    "author": { "@type": "Person", "name": "AI酋长Andy", "url": "https://github.com/AIPMAndy" }
+  }
+  </script>
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./"><img src="./assets/logo.svg" alt="" width="32" height="32"><span>FreeDeal</span></a>
+      <nav class="top-nav" aria-label="相关链接">
+        <a href="./feed.xml">RSS</a>
+        <a href="./data/deals.json">JSON</a>
+        <a href="https://github.com/AIPMAndy/FreeDeal" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>生活羊毛雷达</h1>
+      <p class="lead">定时汇总免登录的公开线报源，按生活场景分类。每条都附原文链接、来源和核对时间，不用自己到处刷线报。</p>
+      <p class="notice">线报有时效，价格、库存和资格可能随时变化，<strong>以原文页面为准</strong>。FreeDeal 只做汇总和跳转，不代领、不下单、不收款。</p>
+      <dl class="meta" id="meta">
+        <div><dt>上次核对</dt><dd id="meta-checked">—</dd></div>
+        <div><dt>线报</dt><dd id="meta-count">—</dd></div>
+        <div><dt>本次新增</dt><dd id="meta-new">—</dd></div>
+        <div><dt>数据源</dt><dd id="meta-sources">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="controls" aria-label="筛选">
+      <div class="chips" id="chips" role="group" aria-label="分类"></div>
+      <div class="tools">
+        <label class="search">
+          <span class="sr-only">关键词搜索</span>
+          <input id="search" type="search" placeholder="搜索关键词，如 话费、立减金、会员" autocomplete="off">
+        </label>
+        <label class="toggle"><input id="only-new" type="checkbox"> 只看本次新增</label>
+        <label class="toggle"><input id="only-free" type="checkbox"> 只看免费 / 0 元</label>
+      </div>
+    </section>
+
+    <p class="result-line" id="result-line" aria-live="polite"></p>
+    <ol class="deals" id="deals"></ol>
+    <p class="empty" id="empty" hidden>没有符合条件的线报。换个关键词或分类试试。</p>
+    <div class="more-wrap"><button class="more" id="more" type="button" hidden>加载更多</button></div>
+
+    <section class="about">
+      <h2>关于数据</h2>
+      <ul>
+        <li>主数据源：<a href="https://new.xianbao.fun/" rel="noopener">线报酷</a> 公开只读接口与 RSS（无需登录和密钥）。按线报酷引用规范注明来源与发布时间，并逐条附原文链接。</li>
+        <li>分类由关键词规则自动判断，可能不准；以原文为准。</li>
+        <li>可选源 V2EX、Telegram 公开预览、羊毛雷达默认关闭，原因见仓库 <code>docs/sources.md</code>。</li>
+        <li>相关项目：<a href="https://github.com/AIPMAndy/FreeCloud" rel="noopener">FreeCloud 云优惠雷达</a> · <a href="https://github.com/AIPMAndy/FreeLife" rel="noopener">FreeLife 家庭省钱攻略</a> · <a href="https://github.com/AIPMAndy/FreeToken" rel="noopener">FreeToken 免费 AI 额度</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>FreeDeal · 作者 <a href="https://github.com/AIPMAndy" rel="noopener">AI酋长Andy</a> · 微信 AIPMAndy · <a href="https://metaver.vip/" rel="noopener">metaver.vip</a> · <a href="https://x.com/AIPMAndy" rel="noopener">X @AIPMAndy</a> · MIT License</p>
+    </div>
+  </footer>
+</body>
+</html>

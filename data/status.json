@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-15T15:27:05Z",
+  "requests": 4,
+  "sources": [
+    {
+      "id": "xianbao",
+      "name": "线报酷",
+      "home": "https://new.xianbao.fun/",
+      "enabled": true,
+      "primary": true,
+      "status": "ok",
+      "endpoints": [
+        {
+          "url": "https://new.xianbao.fun/api/v1/feed?page=1&limit=50",
+          "channel": "全站",
+          "status": "ok",
+          "items": 20
+        },
+        {
+          "url": "https://new.xianbao.fun/api/v1/feed?cate=iqnew&limit=50",
+          "channel": "爱Q生活网",
+          "status": "ok",
+          "items": 20
+        },
+        {
+          "url": "https://new.xianbao.fun/api/v1/feed?cate=zuankeba&limit=50",
+          "channel": "赚客吧",
+          "status": "ok",
+          "items": 20
+        },
+        {
+          "url": "https://new.xianbao.fun/rss.php?limit=50",
+          "channel": "全站 RSS",
+          "status": "ok",
+          "items": 50
+        }
+      ],
+      "errors": [],
+      "fetched": 110,
+      "checkedAt": "2026-12-15T15:27:05Z",
+      "lastSuccessAt": "2026-12-15T15:27:05Z"
+    },
+    {
+      "id": "v2ex_free",
+      "name": "V2EX 免费赠送",
+      "home": "https://www.v2ex.com/go/free",
+      "enabled": false,
+      "primary": false,
+      "status": "disabled",
+      "reason": "V2EX API 文档反对用其输出填充网站；默认关闭，建议只在本地自用时开启。"
+    },
+    {
+      "id": "telegram_baipiaotg",
+      "name": "Telegram 白嫖推送",
+      "home": "https://t.me/s/baipiaotg",
+      "enabled": false,
+      "primary": false,
+      "status": "disabled",
+      "reason": "公开网页预览的再分发边界未核实；默认关闭。开启后只保存标题和原帖链接。"
+    },
+    {
+      "id": "yangmao_radar",
+      "name": "羊毛雷达",
+      "home": "https://icb.qd.je/",
+      "enabled": false,
+      "primary": false,
+      "status": "disabled",
+      "reason": "未找到使用条款，且内容主要转自线报酷，重复度高；默认关闭。"
+    }
+  ],
+  "totalDeals": 154,
+  "newDeals": 33,
+  "categoryCounts": {
+    "其他": 121,
+    "外卖出行": 4,
+    "会员影音": 2,
+    "免费实物": 2,
+    "银行支付": 17,
+    "话费流量": 8
+  }
+}

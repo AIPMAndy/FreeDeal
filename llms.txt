@@ -1,0 +1,22 @@
+# FreeDeal
+
+> FreeDeal 生活羊毛雷达：定时汇总免登录的公开线报源，按银行支付、话费流量、外卖出行、会员影音、免费实物、AI 免费额度、云 / VPS 分类，每条附原文链接、来源和核对时间。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/FreeDeal
+- 许可：MIT
+- 语言：中文（zh-CN）
+
+## 数据
+
+- 线报 JSON：data/deals.json
+- 数据源状态：data/status.json
+- RSS：feed.xml
+
+主数据源为线报酷（https://new.xianbao.fun/）公开只读接口与 RSS。线报内容来自第三方站点，有时效，价格、库存与资格以原文页面为准。FreeDeal 不代领、不下单。
+
+## 相关项目
+
+- FreeCloud 云优惠雷达：https://github.com/AIPMAndy/FreeCloud
+- FreeLife 家庭省钱攻略：https://github.com/AIPMAndy/FreeLife
+- FreeToken 免费 AI 额度：https://github.com/AIPMAndy/FreeToken

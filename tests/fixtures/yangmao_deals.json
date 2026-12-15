@@ -1,0 +1,113 @@
+{
+    "code": 0,
+    "total": 1294,
+    "page": 1,
+    "limit": 5,
+    "items": [
+        {
+            "id": 4176,
+            "title": "大号升级款耳罩灰色1个 3.99元",
+            "url": "https://new.xianbao.fun/haodan/7773623.html",
+            "content": "冬天护耳 男女通用!🔥3.99💰大号升级款耳罩灰色1个 加绒加厚 可折叠 户外防寒保暖",
+            "price": "3.99",
+            "image": "",
+            "category": {
+                "slug": "jd",
+                "name": "京东",
+                "icon": "🐶"
+            },
+            "source": {
+                "slug": "xianbaoku",
+                "name": "线报酷",
+                "color": "#ff5a1f"
+            },
+            "pinned": false,
+            "published_at": 1797346862,
+            "published": "2026-12-15T23:01:02+08:00"
+        },
+        {
+            "id": 4183,
+            "title": "佳尔优优牙胶磨牙棒蘑菇咬咬胶 89.8元",
+            "url": "https://new.xianbao.fun/haodan/7773616.html",
+            "content": "凑.退89.8价下单:",
+            "price": "89.8",
+            "image": "",
+            "category": {
+                "slug": "taobao",
+                "name": "淘宝天猫",
+                "icon": "🛍️"
+            },
+            "source": {
+                "slug": "xianbaoku",
+                "name": "线报酷",
+                "color": "#ff5a1f"
+            },
+            "pinned": false,
+            "published_at": 1797346860,
+            "published": "2026-12-15T23:01:00+08:00"
+        },
+        {
+            "id": 4188,
+            "title": "百事可乐经典口味碳酸饮料 33.9元",
+            "url": "https://new.xianbao.fun/haodan/7773611.html",
+            "content": "购买方案4 步1店铺百事可乐官方旗舰店，商品面价59.9元2领券29-10满1件减14元店铺新客优惠减2元3加购购买 1 件4实付33.9元（单件33.9元） 去购买",
+            "price": "33.9",
+            "image": "",
+            "category": {
+                "slug": "jd",
+                "name": "京东",
+                "icon": "🐶"
+            },
+            "source": {
+                "slug": "xianbaoku",
+                "name": "线报酷",
+                "color": "#ff5a1f"
+            },
+            "pinned": false,
+            "published_at": 1797346848,
+            "published": "2026-12-15T23:00:48+08:00"
+        },
+        {
+            "id": 4184,
+            "title": "泓一紫米面包/南瓜夹心吐司400g 6.8元",
+            "url": "https://new.xianbao.fun/weibo/7773615.html",
+            "content": "泓一 紫米面包/南瓜夹心吐司400g 6.8右上角【...】叠桃琻币抵扣～",
+            "price": "6.8",
+            "image": "",
+            "category": {
+                "slug": "other",
+                "name": "其他",
+                "icon": "✨"
+            },
+            "source": {
+                "slug": "xianbaoku",
+                "name": "线报酷",
+                "color": "#ff5a1f"
+            },
+            "pinned": false,
+            "published_at": 1797346848,
+            "published": "2026-12-15T23:00:48+08:00"
+        },
+        {
+            "id": 4186,
+            "title": "优洁士衣物爆炸盐 1.2kg 19.9元",
+            "url": "https://new.xianbao.fun/haodan/7773613.html",
+            "content": "优洁士衣物爆炸盐神 19.9元1.2kg！够用好久浅色衣服黄/油渍都能解决",
+            "price": "19.9",
+            "image": "",
+            "category": {
+                "slug": "taobao",
+                "name": "淘宝天猫",
+                "icon": "🛍️"
+            },
+            "source": {
+                "slug": "xianbaoku",
+                "name": "线报酷",
+                "color": "#ff5a1f"
+            },
+            "pinned": false,
+            "published_at": 1797346825,
+            "published": "2026-12-15T23:00:25+08:00"
+        }
+    ]
+}
