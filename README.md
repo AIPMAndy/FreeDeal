@@ -10,7 +10,7 @@
 **FreeDeal 生活羊毛雷达：汇总公开线报源，按生活场景分类，附原文链接与核对时间。Open-source life deals radar.**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/FreeDeal/) · [GitHub 仓库](https://github.com/AIPMAndy/FreeDeal)
+- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/FreeDeal)。GitHub Pages 尚未启用。
 - 联系：微信 `AIPMAndy`（备注「FreeDeal」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
 - 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
 - 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
@@ -83,7 +83,7 @@ node --check assets/app.js
 - 某个接口失败时会重试一次；仍失败则标记为 `partial` 或 `unavailable`。源完全失败时保留它上次的数据，旧数据的核对时间不更新。
 - 线报保留最近 7 天、最多 1500 条。
 - 遇到「访问确认」或 Cloudflare 挑战页时记为失败，不尝试绕过。
-- `.github/workflows/publish.yml` 设定每 2 小时采集一次并发布到 GitHub Pages；`.github/workflows/check.yml` 在提交时跑测试和构建。推送到 GitHub 后，定时任务会按这个节奏刷新。
+- 定时采集和 GitHub Pages 发布用的两个 workflow 文件目前只在本地，没有推到这个仓库。当前 GitHub 登录没有 `workflow` 权限，推送 `.github/workflows/` 会被拒绝。在补上这两个文件之前，线上仓库不会每 2 小时自动刷新。
 
 ## 每条线报的字段
 
