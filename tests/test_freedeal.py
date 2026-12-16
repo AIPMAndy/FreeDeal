@@ -234,6 +234,33 @@ class BuildTests(unittest.TestCase):
                 build.ROOT, build.TARGET = old_root, old_target
             for name in ("index.html", "feed.xml", "data/deals.json", "data/status.json", "assets/app.js", "assets/style.css"):
                 self.assertTrue((tmp / "dist" / name).exists(), name)
+            footer = _site_footer((tmp / "dist" / "index.html").read_text(encoding="utf-8"))
+            self.assertIn("微信 AIPMAndy", footer)
+            self.assertIn('href="https://www.a6no1.cn/"', footer)
+
+
+def _site_footer(html):
+    start = html.index('<footer class="foot">')
+    return html[start:html.index("</footer>", start)]
+
+
+class FooterTests(unittest.TestCase):
+    def test_public_html_footers_include_andy_contacts(self):
+        pages = sorted(p for p in ROOT.glob("*.html"))
+        self.assertEqual([p.name for p in pages], ["index.html"])
+        for page in pages:
+            html = page.read_text(encoding="utf-8")
+            if "<footer" not in html:
+                continue
+            footer = _site_footer(html)
+            self.assertIn("微信 AIPMAndy", footer)
+            self.assertNotRegex(footer, r"<a\b[^>]*>[^<]*微信")
+            self.assertNotRegex(footer, r"<(img|svg|canvas)\b")
+            self.assertNotIn("qr", footer.lower())
+            self.assertIn('href="https://www.a6no1.cn/"', footer)
+            self.assertIn(">公司官网</a>", footer)
+            self.assertIn('href="https://metaver.vip/"', footer)
+            self.assertIn(">个人官网</a>", footer)
 
 
 if __name__ == "__main__":
